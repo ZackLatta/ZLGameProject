@@ -108,7 +108,7 @@ public class StageSelectScreen : GameScreen
     /// <param name="content">content manager to load with</param>
     public override void LoadContent(ContentManager content)
     {
-        _screenMusic =  content.Load<Song>("Nicolaas Stulting - Revenge");
+        //_screenMusic =  content.Load<Song>("Nicolaas Stulting - Revenge");
 
         _bosses = new Texture2D[]{content.Load<Texture2D>("Bob"), content.Load<Texture2D>("Bob"), content.Load<Texture2D>("Bob")};
         _buttons = new Rectangle[]{new Rectangle((int)(_center.X/2-250), (int)(_center.Y-25), 350, 350), 
@@ -130,7 +130,7 @@ public class StageSelectScreen : GameScreen
     {
         if (!SongPlaying)
         {
-            MediaPlayer.Play(_screenMusic);
+            //MediaPlayer.Play(_screenMusic);
             SongPlaying = true;
         }
 

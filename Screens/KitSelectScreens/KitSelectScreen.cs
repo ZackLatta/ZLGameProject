@@ -117,7 +117,7 @@ public abstract class KitSelectScreen : GameScreen
     /// <param name="content">content manager to load with</param>
     public override void LoadContent(ContentManager content)
     {
-        _screenMusic =  content.Load<Song>("Nicolaas Stulting - Revenge");
+        //_screenMusic =  content.Load<Song>("Nicolaas Stulting - Revenge");
 
         foreach(ItemSelect i in Items)
         {
