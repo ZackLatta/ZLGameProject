@@ -110,7 +110,7 @@ public class StageSelectScreen : GameScreen
     {
         //_screenMusic =  content.Load<Song>("Nicolaas Stulting - Revenge");
 
-        _bosses = new Texture2D[]{content.Load<Texture2D>("Bob"), content.Load<Texture2D>("Bob"), content.Load<Texture2D>("Bob")};
+        _bosses = new Texture2D[]{content.Load<Texture2D>("KingSlime_Idle1"), content.Load<Texture2D>("darkfairy_phase2_idle"), content.Load<Texture2D>("idle_1")};
         _buttons = new Rectangle[]{new Rectangle((int)(_center.X/2-250), (int)(_center.Y-25), 350, 350), 
                                    new Rectangle((int)_center.X-175, (int)(_center.Y-25), 350, 350), 
                                    new Rectangle((int)(_center.X*1.5 - 100), (int)(_center.Y-25), 350, 350)};
@@ -172,7 +172,7 @@ public class StageSelectScreen : GameScreen
 
         spriteBatch.Draw(_bosses[0], new Vector2(_center.X/2 - 250 + 10, (int)(_center.Y-15)), _source, Color.White, 0, _spriteOrigin, 5.156f, SpriteEffects.None, 0);
         spriteBatch.Draw(_bosses[1], new Vector2(_center.X - 175 + 10, (int)(_center.Y-15)), _source, Color.White, 0, _spriteOrigin, 5.156f, SpriteEffects.None, 0);
-        spriteBatch.Draw(_bosses[2], new Vector2(_center.X*1.5f - 100 + 10, (int)(_center.Y-15)), _source, Color.White, 0, _spriteOrigin, 5.156f, SpriteEffects.None, 0);
+        spriteBatch.Draw(_bosses[2], new Vector2(_center.X*1.5f - 100 + 10, (int)(_center.Y-15)), new Rectangle(0,0, 105,99), Color.White, 0, _spriteOrigin, 3.16f, SpriteEffects.None, 0);
 
         spriteBatch.DrawString(_font, _text, new Vector2(_center.X, _center.Y/2), Color.White, 0f, _stringCenter, 4f, SpriteEffects.None, 0);
 

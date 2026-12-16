@@ -1,8 +1,6 @@
-C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\32x32-bat-sprite.xnb
 C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\Ball.xnb
 C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\Bob.xnb
 C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\Bullet_Bounce.xnb
-C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\colored_packed.xnb
 C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\Dungeon Ruins Tileset Night.xnb
 C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\font.xnb
 C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\Hit.xnb
@@ -234,3 +232,43 @@ C:\Users\Zack\CIS580\ZLGameProject\obj\Release\net9.0\win-x64\refint\ZLGameProje
 C:\Users\Zack\CIS580\ZLGameProject\obj\Release\net9.0\win-x64\ZLGameProject.pdb
 C:\Users\Zack\CIS580\ZLGameProject\obj\Release\net9.0\win-x64\ZLGameProject.genruntimeconfig.cache
 C:\Users\Zack\CIS580\ZLGameProject\obj\Release\net9.0\win-x64\ref\ZLGameProject.dll
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\darkfairy_phase2_idle.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\idle_1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\KingSlime_Idle1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Ball.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Bob.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Bullet_Bounce.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\darkfairy_phase2_idle.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Dungeon Ruins Tileset Night.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\font.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Hit.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\idle_1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\KingSlime_Idle1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Nicolaas Stulting - Revenge.ogg
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Nicolaas Stulting - Revenge.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\PlayerSoul.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Rhapsody - The Death of Privacy.ogg
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Rhapsody - The Death of Privacy.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Select.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\Temp_Death.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\bin\DesktopGL\Content\title.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\darkfairy_phase2_idle.png
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\idle_1.png
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\KingSlime_Idle1.png
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\.mgstats
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Ball.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Bob.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Bullet_Bounce.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\darkfairy_phase2_idle.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Dungeon Ruins Tileset Night.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\font.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Hit.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\idle_1.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\KingSlime_Idle1.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Nicolaas Stulting - Revenge.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\PlayerSoul.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Rhapsody - The Death of Privacy.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Select.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\Temp_Death.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Release\net9.0\win-x64\Content\obj\DesktopGL\net9.0\Content\title.mgcontent

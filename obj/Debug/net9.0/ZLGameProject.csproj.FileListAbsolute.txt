@@ -91,3 +91,15 @@ c:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\Select.wav
 c:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\Temp_Death.wav
 c:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\title.spritefont
 c:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\titlemap.txt
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\darkfairy_phase2_idle.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\idle_1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\KingSlime_Idle1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\darkfairy_phase2_idle.png
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\idle_1.png
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\KingSlime_Idle1.png
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\bin\DesktopGL\Content\darkfairy_phase2_idle.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\bin\DesktopGL\Content\KingSlime_Idle1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\obj\DesktopGL\net9.0\Content\darkfairy_phase2_idle.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\obj\DesktopGL\net9.0\Content\KingSlime_Idle1.mgcontent
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\bin\DesktopGL\Content\idle_1.xnb
+C:\Users\Zack\CIS580\ZLGameProject\bin\Debug\net9.0\Content\obj\DesktopGL\net9.0\Content\idle_1.mgcontent

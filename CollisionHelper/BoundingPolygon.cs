@@ -25,6 +25,13 @@ public struct BoundingPolygon
     public Vector2 Center;
 
     /// <summary>
+    /// default angle 
+    /// </summary>
+    public float DefaultAngle = 0;
+
+    public float CurrentAngle = 0;
+
+    /// <summary>
     /// The normals of each corner of this bounding polygon
     /// </summary>
     public Vector2[] Normals;

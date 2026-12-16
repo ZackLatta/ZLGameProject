@@ -28,8 +28,18 @@ public abstract class TempBullet
     public Vector2 Velocity;
 
     protected Color _color;   
+    
+    public bool WasHit;
+    public bool isColliding;
+    public bool TEMPHASCOLLIDED;
+    public float TEMPANGLE;
+    public float TEMPPREVANGLE;
+    public float speed = 250;
+    public bool IsTracking;
 
-    public TempBullet(Texture2D pixel, bool breakable, int damage)
+    public float MinMaxAngle;
+
+    public TempBullet(Texture2D pixel, bool breakable, int damage, bool istracking, float minmaxangle)
     {
         _pixel = pixel;
         IsBreakable = breakable;
@@ -42,6 +52,11 @@ public abstract class TempBullet
             _color = Color.White;
         }
         _damage = damage;
+        if (istracking)
+        {
+            IsTracking = true;
+            MinMaxAngle = minmaxangle;
+        }
     }
 
     /// <summary>
@@ -74,5 +89,29 @@ public abstract class TempBullet
     public virtual bool CollidesWithPlayer(PlayerSoul p)
     {
         return false;
+    }
+
+
+
+
+    /// <summary>
+    /// gets the angle towards the player
+    /// </summary>
+    /// <param name="p">player soul</param>
+    /// <returns>angle</returns>
+    public float GetAngle(PlayerSoul p)
+    {
+        ///uses Atan2 to get the angle in the quadrant 
+        float targetangle = (float)Math.Atan2(p.Position.Y - Position.Y, p.Position.X - Position.X);
+        float diff = MathHelper.WrapAngle(targetangle - TEMPPREVANGLE);
+        return MathHelper.WrapAngle(TEMPPREVANGLE + (float)Math.Clamp(diff, -MinMaxAngle,MinMaxAngle));
+    }
+
+    public virtual void MoveBullet(float angle, PlayerSoul p, float gt)
+    {
+        Vector2 forward = new Vector2((float)Math.Cos(angle), (float)Math.Sin(angle));
+        Position += forward  * speed * gt;
+        //HitCircle.Center = Position;
+
     }
 }

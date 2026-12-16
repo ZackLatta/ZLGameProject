@@ -89,9 +89,9 @@ public class GameProject : Game
         _player1 = new Player(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _font);
         _player2 = new Player(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _font);
         _player3 = new Player(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _font);
-        _testTurnBased1 = new TurnBasedScreen1(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _player1, _font);
-        _testTurnBased2 = new TurnBasedScreen2(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _player2, _font);
-        _testTurnBased3 = new TurnBasedScreen3(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _player3, _font);
+        _testTurnBased1 = new TurnBasedScreen1(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _player1, _font, "KingSlime_Idle1");
+        _testTurnBased2 = new TurnBasedScreen2(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _player2, _font, "darkfairy_phase2_idle");
+        _testTurnBased3 = new TurnBasedScreen3(GraphicsDevice, new Vector2(_graphics.PreferredBackBufferWidth / 2,  _graphics.PreferredBackBufferHeight / 2), _player3, _font, "idle_1");
         
         base.Initialize();
     }

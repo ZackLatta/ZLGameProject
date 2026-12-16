@@ -11,6 +11,7 @@ using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 using System.Reflection.Metadata.Ecma335;
 using System.Runtime.InteropServices.Marshalling;
+using System.Runtime;
 
 
 
@@ -28,15 +29,9 @@ public class TempRectBullet : TempBullet
 
     public Vector2 WidthHeight;
 
-    public bool WasHit;
-    public bool isColliding;
-    public bool TEMPHASCOLLIDED;
-
-    public float TEMPANGLE;
-    public float TEMPPREVANGLE;
 
 
-    public TempRectBullet(Texture2D pixel, bool breakable, Vector2 position, int width, int height, Vector2 velocity, int damage) : base(pixel, breakable, damage)
+    public TempRectBullet(Texture2D pixel, bool breakable, Vector2 position, int width, int height, Vector2 velocity, int damage, bool istracking, float minmaxangle) : base(pixel, breakable, damage, istracking, minmaxangle)
     {
         Position = position;
         //var Hitsox = new BoundingRectangle(position, width, height);
@@ -47,7 +42,11 @@ public class TempRectBullet : TempBullet
                                                                                                 });
         HitCircle = new BoundingCircle(position, (float)Math.Sqrt(Math.Pow(width,2) + Math.Pow(height,2))/2);
         WidthHeight = new Vector2(width, height);
-        Velocity = velocity; 
+        Velocity = velocity;
+        if(IsTracking == false)
+        {
+            TEMPANGLE = 0;
+        } 
     }
 
     /// <summary>
@@ -55,10 +54,15 @@ public class TempRectBullet : TempBullet
     /// </summary>
     public override void Update(GameTime gameTime, Player p)
     {
+        if (IsTracking)
+        {
+            TEMPANGLE = GetAngle(p.Soul);
+        }
         if(p.Soul.HasSwung && !WasHit)
         {
-            if(CollisionHelper.Collides(HitBox, p.Soul.SwordHitCircle))
+            if(CollisionHelper.Collides(p.Soul.SoulBoundingCircle, HitCircle) && CollisionHelper.Collides(HitBox, p.Soul.SwordHitCircle))
             {
+                SyncHitBoxWithObject(TEMPANGLE);
                 p.Soul.AddReflectVelocity(5);
                 WasHit = true;
 
@@ -72,12 +76,12 @@ public class TempRectBullet : TempBullet
             WasHit = false;
         }
 
-        if(!p.Invunerable && CollisionHelper.Collides(HitBox, p.Soul.SoulBoundingCircle))
+        if(!p.Invunerable && CollisionHelper.Collides(p.Soul.SoulBoundingCircle, HitCircle) && CollisionHelper.Collides(HitBox, p.Soul.SoulBoundingCircle))
         {
             p.CurrentHealth -= _damage;
             p.Invunerable = true;
         }
-        if(CollisionHelper.Collides(HitBox, p.Soul.SoulBoundingCircle))
+        if(CollisionHelper.Collides(p.Soul.SoulBoundingCircle, HitCircle) && CollisionHelper.Collides(HitBox, p.Soul.SoulBoundingCircle))
         {
             isColliding = true;
         }
@@ -86,12 +90,16 @@ public class TempRectBullet : TempBullet
             isColliding = false;
         }
 
-        TEMPANGLE = GetAngle(p.Soul);
+
 
         if(CollisionHelper.Collides(p.Soul.SoulBoundingCircle, HitCircle))
         {
-           RotateHitBox(p.Soul); 
+           SyncHitBoxWithObject(TEMPANGLE - TEMPPREVANGLE);
+           
         }
+        TEMPPREVANGLE = TEMPANGLE;
+
+        MoveBullet(TEMPANGLE, p.Soul, (float)gameTime.ElapsedGameTime.TotalSeconds);
 
     }
 
@@ -101,16 +109,18 @@ public class TempRectBullet : TempBullet
     /// <param name="spriteBatch">the spriteBatch to draw with</param>
     public override void Draw(SpriteBatch spriteBatch)
     {
+        spriteBatch.Draw(_pixel, Position, new Rectangle(0, 0, (int)WidthHeight.X, (int)WidthHeight.Y), Color.White, TEMPANGLE, WidthHeight/2, 1f, SpriteEffects.None, 0f);
+
         if(isColliding == true)
         {
-            DrawPolygon(spriteBatch, _pixel, HitBox.Corners, Color.Red);
+       //     DrawPolygon(spriteBatch, _pixel, HitBox.Corners, Color.Red);
         }
         else
         {
-            DrawPolygon(spriteBatch, _pixel, HitBox.Corners, Color.White);
+        //    DrawPolygon(spriteBatch, _pixel, HitBox.Corners, Color.Purple);
         }
 
-        spriteBatch.Draw(_pixel, Position, new Rectangle((int)Position.X, (int)Position.Y, (int)WidthHeight.X, (int)WidthHeight.Y), Color.White, TEMPANGLE, WidthHeight/2, 1f, SpriteEffects.None, 0f);
+
 
     }
 
@@ -120,37 +130,45 @@ public class TempRectBullet : TempBullet
     }
 
 
-    public void RotateHitBox(PlayerSoul p)
+    /// <summary>
+    /// Syncs angle and position with the object
+    /// </summary>
+    /// <param name="angle">the current angle delta - the previous angle delta, if it is 0, then that means that the angle has been changed</param>
+    public void SyncHitBoxWithObject(float angle)
     {
-        if(TEMPANGLE != TEMPPREVANGLE)
+        var previousCenter = HitBox.Center;
+        HitBox.Center = Position;
+        var moveDelta = HitBox.Center - previousCenter;
+
+        float delta =  MathHelper.WrapAngle(TEMPANGLE - HitBox.CurrentAngle);
+        Matrix translation = Matrix.CreateTranslation(moveDelta.X, moveDelta.Y, 0f);
+        for(int i = 0; i < HitBox.Corners.Length; i++)
         {
-            var angle = TEMPANGLE - TEMPPREVANGLE;
-            Matrix translation = Matrix.CreateTranslation(-HitBox.Center.X, -HitBox.Center.Y, 0f);
-            translation *= Matrix.CreateRotationZ(angle);
+            HitBox.Corners[i] = Vector2.Transform(HitBox.Corners[i], translation);
+        }
+        if(angle != 0)
+        {
+
+            translation = Matrix.CreateTranslation(-HitBox.Center.X, -HitBox.Center.Y, 0f);
+            translation *= Matrix.CreateRotationZ(MathHelper.WrapAngle(delta));
             translation *= Matrix.CreateTranslation(HitBox.Center.X, HitBox.Center.Y, 0f);
-        
             for(int i = 0; i < HitBox.Corners.Length; i++)
             {
                 HitBox.Corners[i] = Vector2.Transform(HitBox.Corners[i], translation);
             }
             HitBox.SetNormals();
+ 
         }
-        TEMPPREVANGLE = TEMPANGLE;
-
-        
+        HitBox.CurrentAngle = TEMPANGLE;
     }
 
 
-    /// <summary>
-    /// gets the angle towards the player
-    /// </summary>
-    /// <param name="p">player soul</param>
-    /// <returns>angle</returns>
-    private float GetAngle(PlayerSoul p)
+    public override void MoveBullet(float angle, PlayerSoul p, float gt)
     {
-        return (float)MathHelper.Clamp((float)Math.Atan((p.Position.Y - Position.Y)/(p.Position.X - Position.X)), 0, (float)Math.PI/2);
-    }
+        base.MoveBullet(angle, p, gt);
+        HitCircle.Center = Position;
 
+    }
 
     /*
         **DEBUGGING METHODs GENERATED BY AI, ONLY PURPOSE IS TO MAKE SURE HITBOXES ARE CORRECTLY DRAWN**

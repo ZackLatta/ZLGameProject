@@ -1,13 +1,16 @@
 Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Ball.png","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Ball.xnb","TextureProcessor","Texture2DContent",681,16469,0.3026123
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Bob.png","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Bob.xnb","TextureProcessor","Texture2DContent",3078,65621,0.024725
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Bullet_Bounce.wav","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Bullet_Bounce.xnb","SoundEffectProcessor","SoundEffectContent",9680,9741,0.4492623
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Dungeon Ruins Tileset Night.png","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Dungeon Ruins Tileset Night.xnb","TextureProcessor","Texture2DContent",13068,524373,0.0581038
-"c:/Users/Zack/CIS580/ZLGameProject/Content/font.spritefont","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/font.xnb","FontDescriptionProcessor","SpriteFontContent",2063,21529,0.1514379
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Hit.wav","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Hit.xnb","SoundEffectProcessor","SoundEffectContent",5540,5601,0.3326571
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Nicolaas Stulting - Revenge.mp3","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Nicolaas Stulting - Revenge.xnb","SongProcessor","SongContent",3170085,145,3.493758
-"c:/Users/Zack/CIS580/ZLGameProject/Content/PlayerSoul.png","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/PlayerSoul.xnb","TextureProcessor","Texture2DContent",6657,82005,0.009672
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Rhapsody - The Death of Privacy.mp3","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Rhapsody - The Death of Privacy.xnb","SongProcessor","SongContent",5779114,149,5.8763866
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Select.wav","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Select.xnb","SoundEffectProcessor","SoundEffectContent",5230,5291,0.3094405
-"c:/Users/Zack/CIS580/ZLGameProject/Content/Temp_Death.wav","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Temp_Death.xnb","SoundEffectProcessor","SoundEffectContent",26962,27023,0.3100018
-"c:/Users/Zack/CIS580/ZLGameProject/Content/title.spritefont","c:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/title.xnb","FontDescriptionProcessor","SpriteFontContent",2063,70681,0.0207839
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Ball.png","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Ball.xnb","TextureProcessor","Texture2DContent",681,16469,0.5361024
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Bob.png","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Bob.xnb","TextureProcessor","Texture2DContent",3078,65621,0.0359812
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Bullet_Bounce.wav","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Bullet_Bounce.xnb","SoundEffectProcessor","SoundEffectContent",9680,9741,0.8985943
+"C:/Users/Zack/CIS580/ZLGameProject/Content/darkfairy_phase2_idle.png","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/darkfairy_phase2_idle.xnb","TextureProcessor","Texture2DContent",1644,32853,0.2220457
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Dungeon Ruins Tileset Night.png","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Dungeon Ruins Tileset Night.xnb","TextureProcessor","Texture2DContent",13068,524373,0.0527852
+"C:/Users/Zack/CIS580/ZLGameProject/Content/font.spritefont","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/font.xnb","FontDescriptionProcessor","SpriteFontContent",2063,21529,0.2443324
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Hit.wav","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Hit.xnb","SoundEffectProcessor","SoundEffectContent",5540,5601,1.1337692
+"C:/Users/Zack/CIS580/ZLGameProject/Content/idle_1.png","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/idle_1.xnb","TextureProcessor","Texture2DContent",4996,41665,0.1156092
+"C:/Users/Zack/CIS580/ZLGameProject/Content/KingSlime_Idle1.png","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/KingSlime_Idle1.xnb","TextureProcessor","Texture2DContent",1067,16469,0.0037131
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Nicolaas Stulting - Revenge.mp3","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Nicolaas Stulting - Revenge.xnb","SongProcessor","SongContent",3170085,145,6.9221387
+"C:/Users/Zack/CIS580/ZLGameProject/Content/PlayerSoul.png","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/PlayerSoul.xnb","TextureProcessor","Texture2DContent",6657,82005,0.0183032
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Rhapsody - The Death of Privacy.mp3","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Rhapsody - The Death of Privacy.xnb","SongProcessor","SongContent",5779114,149,10.673958
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Select.wav","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Select.xnb","SoundEffectProcessor","SoundEffectContent",5230,5291,0.619022
+"C:/Users/Zack/CIS580/ZLGameProject/Content/Temp_Death.wav","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/Temp_Death.xnb","SoundEffectProcessor","SoundEffectContent",26962,27023,0.4721043
+"C:/Users/Zack/CIS580/ZLGameProject/Content/title.spritefont","C:/Users/Zack/CIS580/ZLGameProject/Content/bin/DesktopGL/Content/title.xnb","FontDescriptionProcessor","SpriteFontContent",2063,70681,0.0457849

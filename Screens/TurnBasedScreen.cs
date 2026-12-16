@@ -35,6 +35,8 @@ public abstract class TurnBasedScreen : GameScreen
 
     protected Texture2D _pixel;
 
+    protected string _enemyTexture;
+
 
     /*
     Current Plan: Test out primitive TurnBasedScreen build, as well as primitive builds for player and enemy class
@@ -44,12 +46,13 @@ public abstract class TurnBasedScreen : GameScreen
                                       after appropriate time has elapsed, will switch back to players turn, where the process will be repeat to test repeatability
     */
 
-    public TurnBasedScreen(GraphicsDevice gd, Vector2 c, Player p, SpriteFont f)
+    public TurnBasedScreen(GraphicsDevice gd, Vector2 c, Player p, SpriteFont f, string enemy)
     {
         _player = p;
         _center = c;
         _graphicsDevice = gd;
         _font = f;
+        _enemyTexture = enemy;
     }
 
     /// <summary>
@@ -61,7 +64,7 @@ public abstract class TurnBasedScreen : GameScreen
         _pixel = new Texture2D(_graphicsDevice, 1,1);
         _pixel.SetData(new Color[] {Color.White});
 
-        Enemy = new Enemy(_pixel, "Bob", _center, _player);
+        Enemy = new Enemy(_pixel, _enemyTexture, _center, _player);
         Enemy.LoadContent(content);
         _player.LoadContent(content, Enemy);
 

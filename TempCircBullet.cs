@@ -30,7 +30,7 @@ public class TempCircBullet : TempBullet
 
     private Vector2 _origin = new Vector2(32,32);
 
-    public TempCircBullet(Texture2D pixel, bool breakable, Vector2 position, float radius, Vector2 velocity, int damage) : base(pixel,breakable, damage)
+    public TempCircBullet(Texture2D pixel, bool breakable, Vector2 position, float radius, Vector2 velocity, int damage) : base(pixel,breakable, damage, false, 0)
     {
         Position = position;
         HitCircle = new BoundingCircle(position, radius);

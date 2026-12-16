@@ -18,7 +18,7 @@ namespace ZLGameProject;
 /// </summary>
 public class TurnBasedScreen1 : TurnBasedScreen
 {
-    public TurnBasedScreen1(GraphicsDevice gd, Vector2 c, Player p, SpriteFont f): base(gd, c, p, f)
+    public TurnBasedScreen1(GraphicsDevice gd, Vector2 c, Player p, SpriteFont f, string enemy): base(gd, c, p, f, enemy)
     {
         
     }
@@ -26,7 +26,7 @@ public class TurnBasedScreen1 : TurnBasedScreen
     public override void LoadContent(ContentManager content)
     {
         base.LoadContent(content);
-        Enemy._testAttack.bullets = new List<TempBullet>(){new TempRectBullet(_pixel, false, new Vector2(_center.X - 100, _center.Y), 60, 60,new(10,10), 5)};
+        Enemy._testAttack.bullets = new List<TempBullet>(){new TempRectBullet(_pixel, false, new Vector2(_center.X - 100, _center.Y), 60, 60,new(10,10), 5, true, (float)Math.PI/2)};
         _player.Soul.SetMovement(PlayerSoul.State.Normal);
         _player.Soul.Position = new Vector2(_center.X, _center.Y);
     }
