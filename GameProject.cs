@@ -231,7 +231,7 @@ public class GameProject : Game
                 break;
         }
 
-        triangle.Draw();
+        //triangle.Draw();
         _spriteBatch.End();
 
         base.Draw(gameTime);
